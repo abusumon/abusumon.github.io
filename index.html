@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md Abu Bakkar Siddik Sumon</title>
+<meta name="claude:search" content="A personal academic profile page: a grey profile card with a portrait that overlaps its corner, name, position, icon links, and address and contact columns, followed by a tab bar and sections for biography, research interests, projects, publications, experience, honours and links. An edit mode lets the owner change the photo and its backdrop and add, edit, reorder or remove any entry in the browser, then export the updated page.">
+<script>try{if(localStorage.getItem("sumon-theme")==="dark")document.documentElement.classList.add("dark")}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal and quiet, like a university staff profile.
+   IDEA: the faculty profile card, with the portrait set over its corner.
+   PICTURE: the portrait, on a backdrop colour the owner can change.
+   COLOUR and TYPE: white ground, light grey panel, near-black type, one blue for links; Barlow.
+   LAYOUT: profile card, tab bar, then sections in an indented reading column. */
+:root{color-scheme:light;--bg:light-dark(#fff,#111418);--ink:light-dark(#111,#e9eaec);--mut:light-dark(#575757,#a3a8b0);--panel:light-dark(#f4f4f4,#1b2026);--rule:light-dark(#cfcfcf,#2f363e);--acc:light-dark(#1d4f91,#86b4f0)}
+html.dark{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;transition:background-color .35s ease,color .35s ease}
+a,button,.soc a,.ct a,.panel,nav.tabs{transition:color .2s ease,background-color .35s ease,border-color .2s ease}
+/* gentle entrance; only when the script is running and not while editing */
+body.anim .pc{animation:rise .6s cubic-bezier(.2,.7,.2,1) both}
+body.anim:not(.ed) .sec{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
+body.anim:not(.ed) .sec.in{opacity:1;transform:none}
+.ph img{opacity:0;transition:opacity .5s ease}.ph img.ok{opacity:1}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+a{color:var(--acc)}h1,h2,h3{line-height:1.15;margin:0}
+.wrap{max-width:1440px;margin:0 auto;padding:24px max(2vw,16px) 0}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}body.anim .sec{opacity:1!important;transform:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<style>
+.pc{position:relative;padding:34px 0 0 33px}
+.panel{background:var(--panel);display:grid;grid-template-columns:282px minmax(0,1fr);min-height:476px}
+.ph{position:absolute;left:0;top:0;width:315px;height:420px;background:var(--phbg,#c9d6e3);overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.info{grid-column:2;position:relative;padding:46px 40px 40px 43px}
+.info h1{font-size:clamp(30px,3.2vw,42px);font-weight:400;padding-right:280px;text-wrap:balance}
+.role{margin:10px 0 0;font-size:17px;padding-right:280px}
+.soc{position:absolute;top:40px;right:40px;display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end;max-width:260px}
+.soc a{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;color:var(--mut);border-radius:4px}
+.soc a:hover{color:var(--ink);background:var(--rule)}.soc svg{width:21px;height:21px;fill:currentColor}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:56px}
+.cols>div+div{border-left:1px solid var(--rule);padding-left:42px}
+.cols>div:first-child{padding-right:30px}
+.cols h3{font-size:19px;font-weight:700;margin-bottom:22px}
+.addr p{margin:0;line-height:1.75}
+.ct{list-style:none;margin:0;padding:0}
+.ct li{display:flex;gap:10px;align-items:center;margin-bottom:8px;color:var(--mut)}
+.ct li svg{width:17px;height:17px;fill:currentColor;flex:none}
+.ct a{color:var(--mut);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ct a:hover{color:var(--ink);text-decoration:underline}
+@media(max-width:980px){.info h1,.role{padding-right:0}.soc{position:static;justify-content:flex-start;margin-top:18px;max-width:none}}
+@media(max-width:760px){.pc{padding:0}.ph{position:relative;width:min(315px,100%);height:auto;aspect-ratio:3/4;margin:0 auto -60px;z-index:1}
+.panel{grid-template-columns:1fr;min-height:0;padding-top:60px}.info{grid-column:1;padding:24px 20px 28px}
+.cols{grid-template-columns:1fr;margin-top:28px}.cols>div+div{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:20px;margin-top:20px}}
+</style>
+<section class="pc" id="card"></section>
+
+<style>
+nav.tabs{position:sticky;top:0;z-index:5;background:var(--bg);margin-top:44px;display:flex;gap:4px 26px;overflow-x:auto;padding:0 0 0 0}
+nav.tabs a{flex:none;padding:12px 0 10px;color:var(--ink);text-decoration:none;font-size:16px;font-weight:700;border-bottom:3px solid transparent;margin:0 12px}
+nav.tabs a:first-child{margin-left:12px}
+.theme{flex:none;margin:6px 12px 6px auto;font:inherit;font-size:15px;font-weight:600;min-height:38px;padding:0 14px;border:1px solid var(--rule);border-radius:4px;background:var(--panel);color:var(--ink);cursor:pointer}
+.theme:hover{border-color:var(--ink)}.theme:focus-visible{outline:2px solid var(--acc)}
+nav.tabs{position:sticky}nav.tabs a{border-bottom-color:transparent!important}
+nav.tabs a:hover,nav.tabs a:focus-visible{outline:none;color:var(--acc)}
+.ink{position:absolute;bottom:0;left:0;height:3px;width:0;background:var(--ink);border-radius:2px;transition:transform .35s cubic-bezier(.2,.7,.2,1),width .35s cubic-bezier(.2,.7,.2,1),background-color .35s ease;pointer-events:none}
+nav.tabs.scrolled{box-shadow:0 6px 14px -10px rgba(0,0,0,.35)}
+.body{padding-left:clamp(0px,calc((100% - 820px) / 2 - 60px),300px)}
+.sec{padding:52px 0 6px;max-width:820px}
+.sec>h2{font-size:32px;font-weight:400;margin-bottom:22px}
+.it{margin:0 0 22px;position:relative}
+.it h3{font-size:19px;font-weight:600}
+.it .sub{color:var(--mut);margin:2px 0 0;font-size:17px}
+.it p.tx{margin:6px 0 0;white-space:pre-line}
+.it .lk{margin:4px 0 0;font-size:17px}
+footer{color:var(--mut);font-size:14px;padding:40px 0 50px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--rule);margin-top:40px}
+footer button{all:unset;cursor:pointer;color:var(--mut);text-decoration:underline}
+footer button:focus-visible{outline:2px solid var(--acc)}
+</style>
+<nav class="tabs" aria-label="Sections"><div id="tabs" style="display:contents"></div><span class="ink" id="ink"></span><button type="button" id="themeBtn" class="theme">Dark mode</button></nav>
+<div class="body"><div id="secs"></div>
+<footer><span id="foot"></span><span class="draft">Draft, not published</span></footer></div>
+</main>
+
+<style>
+/* edit mode */
+.bar{position:sticky;bottom:0;z-index:20;background:#13233b;color:#fff;display:none;gap:8px;flex-wrap:wrap;align-items:center;padding:10px max(2vw,16px);font-size:15px}
+body.ed .bar{display:flex}
+.bar button,.ebtn{font:inherit;font-size:14px;min-height:36px;padding:0 12px;border-radius:4px;border:1px solid #6d86ad;background:#1f3658;color:#fff;cursor:pointer}
+.bar button:focus-visible,.ebtn:focus-visible{outline:2px solid #ffd166}
+.bar .msg{margin-left:auto;opacity:.85}
+.ebtn{background:var(--acc);border-color:var(--acc);font-size:13px;min-height:30px;padding:0 9px}
+.ebtn.x{background:#b3261e;border-color:#b3261e}
+.tools,.fld{display:none;gap:6px;flex-wrap:wrap;margin-top:6px}
+body.ed .tools,body.ed .fld{display:flex}
+.ct li.fld{display:none}body.ed .ct li.fld{display:flex}
+body.ed [data-k]{outline:1px dashed light-dark(#9db3d4,#4a6488);outline-offset:2px;border-radius:2px;min-height:1em}
+body.ed [data-k]:focus{outline:2px solid var(--acc);background:light-dark(#fffbe6,#2a2a1a)}
+body.ed [data-k]:empty::before{content:attr(data-ph);color:var(--mut);font-style:italic}
+.fld input,.fld select{font:inherit;font-size:16px;padding:4px 8px;border:1px solid var(--rule);border-radius:4px;background:var(--bg);color:var(--ink);flex:1 1 160px}
+.phtools{position:absolute;left:8px;right:8px;bottom:8px;display:none;gap:6px;flex-wrap:wrap;background:rgba(0,0,0,.6);padding:8px;border-radius:6px;color:#fff;font-size:13px;align-items:center}
+body.ed .phtools{display:flex}
+.phtools input[type=color]{width:36px;height:30px;padding:0;border:0;background:none}
+.dlg{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;z-index:30;padding:16px}
+.dlg.on{display:flex}
+.dlg>div{background:var(--bg);color:var(--ink);max-width:720px;width:100%;padding:20px;border-radius:8px}
+.dlg textarea{width:100%;height:46vh;font:13px/1.4 ui-monospace,monospace;background:var(--panel);color:var(--ink);border:1px solid var(--rule)}
+.dlg p{margin:0 0 10px}
+.draft{display:none;background:#ffd166;color:#222;font-size:13px;padding:2px 10px;border-radius:3px}
+body.hasdraft.ed .draft{display:inline-block}
+</style>
+<div class="bar" role="toolbar" aria-label="Edit tools">
+  <strong>Editing</strong>
+  <button type="button" id="bUndo">Undo</button>
+  <button type="button" id="bAddSec">Add section</button>
+  <button type="button" id="bPub" style="background:#1f7a3d;border-color:#3fa564">Publish to live site</button>
+  <button type="button" id="bExport">Download page</button>
+  <button type="button" id="bJson">Copy data</button>
+  <button type="button" id="bImport">Paste data</button>
+  <button type="button" id="bReset">Discard draft</button>
+  <button type="button" id="bForget">Forget GitHub key</button>
+  <button type="button" id="bDone">Done</button>
+  <span class="msg" id="msg">Click any dashed text to change it. Changes save in this browser.</span>
+</div>
+<div class="dlg" id="dlg"><div><p id="dlgT"></p><textarea id="dlgX" spellcheck="false"></textarea><div style="display:flex;gap:8px;margin-top:10px;justify-content:flex-end"><button type="button" class="ebtn" id="dlgOk">OK</button><button type="button" class="ebtn x" id="dlgNo">Close</button></div></div></div>
+<div class="dlg" id="tok"><div>
+<p><strong>Connect this browser to your GitHub repo</strong></p>
+<p>Publishing needs a GitHub key that can change this one repository. It is kept only in this browser and sent only to GitHub.</p>
+<p>1. Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a><br>2. Repository access: <b>Only select repositories</b> → <b id="tokRepo"></b><br>3. Permissions → Repository → <b>Contents: Read and write</b><br>4. Generate, copy, and paste it here.</p>
+<input type="password" id="tokIn" autocomplete="off" placeholder="github_pat_…" aria-label="GitHub key" style="width:100%;font:16px ui-monospace,monospace;padding:8px;border:1px solid var(--rule);border-radius:4px;background:var(--panel);color:var(--ink)">
+<p id="tokErr" style="color:#b3261e;margin:8px 0 0"></p>
+<div style="display:flex;gap:8px;margin-top:12px;justify-content:flex-end"><button type="button" class="ebtn" id="tokOk">Save and publish</button><button type="button" class="ebtn x" id="tokNo">Cancel</button></div></div></div>
+<input type="file" id="fileIn" accept="image/*" hidden>
+
+<!-- All page content lives here. Change it with "Edit page" at the bottom, or by hand. -->
+<script type="application/json" id="data">
+{
+"site":{"footer":"© 2026 Md Abu Bakkar Siddik Sumon"},
+"profile":{
+ "name":"Md Abu Bakkar Siddik Sumon",
+ "role":"B.Sc. student (final year), Mathematics Discipline, Khulna University",
+ "photo":"photo.jpg","photoBg":"#c9d6e3",
+ "social":[{"kind":"github","url":"https://github.com/abusumon"},{"kind":"linkedin","url":"https://www.linkedin.com/in/siddik-sumon/"},{"kind":"email","url":"mailto:abusumon1701@gmail.com"}],
+ "address":["Mathematics Discipline","Khulna University","Khulna 9208","Bangladesh"],
+ "contact":[{"kind":"email","value":"abusumon1701@gmail.com","url":"mailto:abusumon1701@gmail.com"},{"kind":"github","value":"github.com/abusumon","url":"https://github.com/abusumon"},{"kind":"linkedin","value":"linkedin.com/in/siddik-sumon","url":"https://www.linkedin.com/in/siddik-sumon/"}]
+},
+"sections":[
+ {"title":"Biography","items":[
+  {"title":"","sub":"","text":"Md Abu Bakkar Siddik Sumon is a final-year undergraduate in the Mathematics Discipline at Khulna University, Bangladesh, and graduates in December 2026. His undergraduate thesis, supervised by Md. Azizur Rahman, compares controlled and essential mutation in a genetic algorithm for the travelling salesman problem across 30 TSPLIB instances. Alongside it he wrote a solo preprint that ablates essential mutation, local search and similarity elimination in an EAX-based memetic TSP solver.","url":"","linkLabel":""},
+  {"title":"","sub":"","text":"He is now working on multi-agent pathfinding, starting with his own C++ implementation of PIBT written from the original paper and tested on the MovingAI benchmarks, with LaCAM as the next step. An earlier project co-evolved a quadruped robot's leg morphology and CPG gait controller for a box-pushing task in PyBullet. His mathematics background (ODEs, PDEs, numerical analysis, graph theory and mathematical modelling) shapes how he studies optimisers: he wants to know why an algorithm behaves the way it does, and not only whether it wins a benchmark.","url":"","linkLabel":""},
+  {"title":"","sub":"","text":"Outside research he founded and develops NekoTab, a tournament tabulation platform for competitive debate. He served as Assistant General Secretary of Noiayeek, the university debate club, and has tutored mathematics and physics for grades 9 to 12 for four years. He is applying for a master's programme in Japan for AY2027.","url":"","linkLabel":""}
+ ]},
+ {"title":"Research interests","items":[
+  {"title":"Evolutionary computation","sub":"","text":"Memetic algorithms and mutation operators for combinatorial optimisation, with controlled ablations that test which components actually matter.","url":"","linkLabel":""},
+  {"title":"Multi-agent pathfinding and coordination","sub":"","text":"Scalable MAPF solvers such as PIBT and LaCAM, and coordination of fleets of autonomous agents in logistics settings.","url":"","linkLabel":""},
+  {"title":"Morphology and control co-design","sub":"","text":"Jointly evolving a robot's body and controller in simulation, moving toward heterogeneous multi-agent settings.","url":"","linkLabel":""},
+  {"title":"Mathematical modelling","sub":"","text":"Dynamical systems, mathematical biology and environmental data.","url":"","linkLabel":""}
+ ]},
+ {"title":"Projects","items":[
+  {"title":"MAPF from scratch","sub":"C++ · 2026","text":"Own implementation of PIBT (Priority Inheritance with Backtracking) for multi-agent pathfinding, with a solution checker and a benchmark runner on MovingAI maps. LaCAM is the next step.","url":"https://github.com/abusumon/mapf-from-scratch","linkLabel":"Code on GitHub"},
+  {"title":"Co-evolving quadruped gait and morphology","sub":"Python · PyBullet · 2026","text":"A memetic genetic algorithm that evolves a quadruped's CPG gait parameters, leg length and steering gains in one 24-gene genome to push a box to a goal.","url":"https://github.com/abusumon/Morphological-and-Control-Evolution","linkLabel":"Code on GitHub"},
+  {"title":"NekoTab","sub":"Django · Vue · PostgreSQL · Celery · Docker","text":"Debate tournament tabulation platform that I founded and develop, built on a fork of an open-source tab system.","url":"https://nekotab.com","linkLabel":"nekotab.com"}
+ ]},
+ {"title":"Publications","items":[
+  {"title":"The Operators That Didn't Matter: A Controlled Autopsy of Mutation Protection, Local Search, and Similarity Elimination in Memetic TSP Solvers","sub":"Md Abu Bakkar Siddik Sumon. Preprint, 2026.","text":"","url":"https://github.com/abusumon/Memetic-Autopsy","linkLabel":"Code and data"},
+  {"title":"Controlled versus Essential Mutation in a Genetic Algorithm for the TSP","sub":"Undergraduate thesis, Mathematics Discipline, Khulna University, 2026. Supervisor: Md. Azizur Rahman.","text":"","url":"https://github.com/abusumon/controlled-essential-tsp","linkLabel":"Code, results and appendix"},
+  {"title":"Sea-surface temperature and marine fish production","sub":"Book chapter (co-author).","text":"","url":"https://doi.org/10.58532/nbennur3239C14","linkLabel":"DOI: 10.58532/nbennur3239C14"}
+ ]},
+ {"title":"Experience","items":[
+  {"title":"Founder and developer, NekoTab","sub":"","text":"Designs, builds and runs the platform end to end.","url":"","linkLabel":""},
+  {"title":"Assistant General Secretary, Noiayeek (Khulna University debate club)","sub":"","text":"Organised three to four club events and taught new members how to debate. Stepped down to build NekoTab.","url":"","linkLabel":""},
+  {"title":"Trainer, Tab Director Training Workshop","sub":"Debate Association of Kenya","text":"","url":"","linkLabel":""},
+  {"title":"Organiser, two national debate tournaments","sub":"","text":"Key organiser of two national tournaments with more than 30 participating universities.","url":"","linkLabel":""},
+  {"title":"Tutor, mathematics and physics","sub":"4 years","text":"Grades 9 to 12, more than 20 students.","url":"","linkLabel":""}
+ ]},
+ {"title":"Honours","items":[
+  {"title":"Regional champion, Bangladesh Physics Olympiad 2020","sub":"Dhaka North Region","text":"","url":"","linkLabel":""},
+  {"title":"Khulna University general scholarship","sub":"","text":"Awarded three times, each covering one term's tuition.","url":"","linkLabel":""},
+  {"title":"Hult Prize at Khulna University","sub":"","text":"Semi-finalist, third year.","url":"","linkLabel":""},
+  {"title":"Chess","sub":"","text":"Represented the Mathematics Discipline.","url":"","linkLabel":""}
+ ]},
+ {"title":"Outside work","items":[
+  {"title":"","sub":"","text":"Chess (1138 rapid on Chess.com), guitar, learning Japanese, anime.","url":"","linkLabel":""}
+ ]},
+ {"title":"Links","items":[
+  {"title":"","sub":"","text":"","url":"https://github.com/abusumon","linkLabel":"GitHub"},
+  {"title":"","sub":"","text":"","url":"https://www.linkedin.com/in/siddik-sumon/","linkLabel":"LinkedIn"},
+  {"title":"","sub":"","text":"","url":"https://nekotab.com","linkLabel":"NekoTab"},
+  {"title":"","sub":"","text":"","url":"https://www.chess.com/member/sumon40","linkLabel":"Chess.com"}
+ ]}
+]
+}
+</script>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const KEY='sumon-profile-draft-v2';
+const SRC='<!DOCTYPE html>\n'+document.documentElement.outerHTML;
+const BASE=JSON.parse($('#data').textContent);
+let D=structuredClone(BASE), hist=[], editing=false;
+try{const s=localStorage.getItem(KEY);if(s){D=JSON.parse(s);document.body.classList.add('hasdraft')}}catch(e){}
+
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^(https?:|mailto:|tel:|#|[\w./-]+$)/i.test(u||'')?u:'#';
+const slug=(t,i)=>(t||'section').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'-'+i;
+const ICON={github:'<path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/>',
+linkedin:'<path d="M3 3h18v18H3zm3.2 7.2V18h2.4v-7.8zM7.4 6.3a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8zm3 3.9V18h2.4v-3.9c0-1 .2-2 1.5-2s1.3 1.2 1.3 2V18H18v-4.3c0-2.1-.5-3.7-2.9-3.7-1.2 0-1.9.6-2.3 1.2v-1z"/>',
+email:'<path d="M2 5h20v14H2zm2 2v.5l8 5 8-5V7zm16 2.8-8 5-8-5V17h16z"/>',
+web:'<path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-3a15 15 0 0 0-1.3-3.9A8 8 0 0 1 18.9 8zM12 4c.9 1.2 1.6 2.6 2 4h-4c.4-1.4 1.1-2.8 2-4zM4.3 14a8 8 0 0 1 0-4h3.4a16 16 0 0 0 0 4zm.8 2h3a15 15 0 0 0 1.3 3.9A8 8 0 0 1 5.1 16zm3-8h-3a8 8 0 0 1 4.3-3.9A15 15 0 0 0 8.1 8zM12 20c-.9-1.2-1.6-2.6-2-4h4c-.4 1.4-1.1 2.8-2 4zm2.3-6H9.7a14 14 0 0 1 0-4h4.6a14 14 0 0 1 0 4zm.3 5.9c.6-1.2 1-2.5 1.3-3.9h3a8 8 0 0 1-4.3 3.9zM16.3 14a16 16 0 0 0 0-4h3.4a8 8 0 0 1 0 4z"/>',
+phone:'<path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/>',
+orcid:'<path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM8.3 17H6.7V9h1.6zm-.8-9.2a1 1 0 1 1 0-2 1 1 0 0 1 0 2zM11 9h3c2.9 0 4.1 2.1 4.1 4s-1.4 4-4.1 4h-3zm1.6 1.4v5.2h1.3c2 0 2.6-1.5 2.6-2.6 0-1.7-1-2.6-2.6-2.6z"/>',
+scholar:'<path d="M12 3 1 9l11 6 9-4.9V17h2V9zM5 13.2V17c0 1.7 3.1 3 7 3s7-1.3 7-3v-3.8l-7 3.8z"/>',
+link:'<path d="M6 6h7v2H8.4l9.3 9.3-1.4 1.4L7 9.4V14H5V6z" transform="rotate(90 12 12)"/>'};
+const svg=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k]||ICON.web}</svg>`;
+const kinds=Object.keys(ICON);
+
+const t=(k,v,tag='span',ph='Empty',cls='')=>`<${tag}${cls?` class="${cls}"`:''} data-k="${k}" data-ph="${esc(ph)}">${esc(v)}</${tag}>`;
+const get=k=>k.split('.').reduce((o,p)=>o?.[p],D);
+const set=(k,v)=>{const ps=k.split('.'),l=ps.pop();ps.reduce((o,p)=>o[p],D)[l]=v};
+const kindSel=(f,cur)=>`<select data-f="${f}" aria-label="Icon">${kinds.map(k=>`<option${k===cur?' selected':''}>${k}</option>`).join('')}</select>`;
+
+function render(){
+  const p=D.profile;
+  document.title=p.name||'Profile';
+  $('#foot').innerHTML=t('site.footer',D.site.footer);
+  $('#tabs').innerHTML=D.sections.map((x,i)=>`<a href="#${slug(x.title,i)}">${esc(x.title||'Untitled')}</a>`).join('');
+
+  $('#card').innerHTML=`
+  <div class="ph" style="--phbg:${esc(p.photoBg)}">${p.photo?`<img src="${esc(p.photo)}" alt="Portrait of ${esc(p.name)}">`:''}
+    <div class="phtools"><button type="button" class="ebtn" data-a="photo">Change photo</button>
+    <label>Backdrop <input type="color" value="${esc(p.photoBg)}" data-a="phbg"></label>
+    <button type="button" class="ebtn x" data-a="nophoto">Remove</button></div></div>
+  <div class="panel"><div class="info">
+    ${t('profile.name',p.name,'h1','Your name')}
+    ${t('profile.role',p.role,'p','Position','role')}
+    <div class="soc">${p.social.map(x=>`<a href="${esc(safeUrl(x.url))}" aria-label="${esc(x.kind)}" title="${esc(x.kind)}">${svg(x.kind)}</a>`).join('')}</div>
+    <div class="fld" style="flex-direction:column;margin-top:14px">${p.social.map((x,i)=>`<div class="fld">${kindSel(`profile.social.${i}.kind`,x.kind)}
+      <input data-f="profile.social.${i}.url" value="${esc(x.url)}" placeholder="https://…" aria-label="Icon link">
+      <button type="button" class="ebtn x" data-a="del" data-l="profile.social" data-i="${i}">Remove</button></div>`).join('')}
+      <div class="fld"><button type="button" class="ebtn" data-a="add" data-l="profile.social">Add icon</button></div></div>
+    <div class="cols">
+      <div class="addr"><h3>Address</h3>${p.address.map((x,i)=>t('profile.address.'+i,x,'p','Address line')).join('')}
+        <div class="tools"><button type="button" class="ebtn" data-a="add" data-l="profile.address">Add line</button>${p.address.length?`<button type="button" class="ebtn x" data-a="del" data-l="profile.address" data-i="${p.address.length-1}">Remove last line</button>`:''}</div></div>
+      <div><h3>Contact</h3><ul class="ct">${p.contact.map((x,i)=>`<li>${svg(x.kind)}<a href="${esc(safeUrl(x.url))}">${t(`profile.contact.${i}.value`,x.value,'span','Shown text')}</a></li>
+        <li class="fld">${kindSel(`profile.contact.${i}.kind`,x.kind)}<input data-f="profile.contact.${i}.url" value="${esc(x.url)}" placeholder="Link (https:// or mailto:)" aria-label="Contact link"><button type="button" class="ebtn x" data-a="del" data-l="profile.contact" data-i="${i}">Remove</button></li>`).join('')}</ul>
+        <div class="tools"><button type="button" class="ebtn" data-a="add" data-l="profile.contact">Add contact</button></div></div>
+    </div>
+  </div></div>`;
+
+  $('#secs').innerHTML=D.sections.map((sec,si)=>`<section class="sec" id="${slug(sec.title,si)}">
+    ${t(`sections.${si}.title`,sec.title,'h2','Section title')}
+    <div class="tools" style="margin:-10px 0 16px"><button type="button" class="ebtn" data-a="up" data-l="sections" data-i="${si}">Move up</button><button type="button" class="ebtn" data-a="down" data-l="sections" data-i="${si}">Move down</button><button type="button" class="ebtn x" data-a="del" data-l="sections" data-i="${si}">Delete section</button></div>
+    ${sec.items.map((it,ii)=>{const b=`sections.${si}.items.${ii}`;return `<div class="it">
+      ${it.title||editing?t(b+'.title',it.title,'h3','Heading (optional)'):''}
+      ${it.sub||editing?t(b+'.sub',it.sub,'p','Detail line (optional)','sub'):''}
+      ${it.text||editing?t(b+'.text',it.text,'p','Text (optional)','tx'):''}
+      ${it.url?`<p class="lk"><a href="${esc(safeUrl(it.url))}">${esc(it.linkLabel||it.url)}</a></p>`:''}
+      <div class="fld"><input data-f="${b}.url" value="${esc(it.url)}" placeholder="Link (optional)" aria-label="Link"><input data-f="${b}.linkLabel" value="${esc(it.linkLabel)}" placeholder="Link text" aria-label="Link text"></div>
+      <div class="tools"><button type="button" class="ebtn" data-a="up" data-l="sections.${si}.items" data-i="${ii}">Up</button><button type="button" class="ebtn" data-a="down" data-l="sections.${si}.items" data-i="${ii}">Down</button><button type="button" class="ebtn x" data-a="del" data-l="sections.${si}.items" data-i="${ii}">Delete</button></div>
+    </div>`}).join('')}
+    <div class="tools" style="margin-bottom:20px"><button type="button" class="ebtn" data-a="add" data-l="sections.${si}.items">Add entry</button></div>
+  </section>`).join('');
+
+  document.querySelectorAll('[data-k]').forEach(el=>{try{el.contentEditable=editing?'plaintext-only':'false'}catch(e){el.contentEditable=editing?'true':'false'}});
+  reveal();spy();
+}
+
+// underline the tab of the section being read
+// active tab: measured at most once per frame, underline slides to it
+let ticking=false,lastOn=-1;
+function spy(){if(ticking)return;ticking=true;requestAnimationFrame(()=>{ticking=false;
+  const tabs=[...document.querySelectorAll('#tabs a')],secs=[...document.querySelectorAll('.sec')];let on=0;
+  for(let i=0;i<secs.length;i++){if(secs[i].getBoundingClientRect().top<140)on=i;else break}
+  if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)on=secs.length-1;
+  $('nav.tabs').classList.toggle('scrolled',$('nav.tabs').getBoundingClientRect().top<=0&&scrollY>40);
+  tabs.forEach((a,i)=>a.classList.toggle('on',i===on));moveInk(tabs[on],on!==lastOn);lastOn=on})}
+function moveInk(a){const ink=$('#ink'),nav=$('nav.tabs');if(!a){ink.style.width=0;return}
+  ink.style.width=a.offsetWidth+'px';ink.style.transform=`translateX(${a.offsetLeft}px)`;
+  if(a.offsetLeft<nav.scrollLeft||a.offsetLeft+a.offsetWidth>nav.scrollLeft+nav.clientWidth)nav.scrollTo({left:a.offsetLeft-20,behavior:'smooth'})}
+addEventListener('scroll',spy,{passive:true});addEventListener('resize',()=>{lastOn=-1;spy()});
+// tab clicks glide to the section, even where the browser skips CSS smooth scrolling
+document.addEventListener('click',e=>{const a=e.target.closest('#tabs a');if(!a)return;const el=document.getElementById(a.hash.slice(1));if(!el)return;e.preventDefault();
+  el.classList.add('in');const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  scrollTo({top:el.getBoundingClientRect().top+scrollY-64,behavior:reduce?'auto':'smooth'});history.replaceState(null,'',a.hash)});
+// sections ease in as they come into view
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'}):null;
+function reveal(){document.querySelectorAll('.sec:not(.in)').forEach(s=>io?io.observe(s):s.classList.add('in'));
+  const img=document.querySelector('.ph img');if(img){if(img.complete)img.classList.add('ok');else img.onload=img.onerror=()=>img.classList.add('ok')}}
+// light by default; dark only when the visitor presses the button
+const tb=$('#themeBtn'),root=document.documentElement;
+const showTheme=()=>{const d=root.classList.contains('dark');tb.textContent=d?'Light mode':'Dark mode';tb.setAttribute('aria-pressed',d)};
+tb.onclick=()=>{root.classList.toggle('dark');try{localStorage.setItem('sumon-theme',root.classList.contains('dark')?'dark':'light')}catch(e){}showTheme()};
+showTheme();
+
+const NEW={'profile.social':()=>({kind:'web',url:''}),'profile.address':()=>'','profile.contact':()=>({kind:'web',value:'',url:''}),'sections':()=>({title:'New section',items:[]})};
+const newItem=()=>({title:'',sub:'',text:'',url:'',linkLabel:''});
+function snap(){hist.push(JSON.stringify(D));if(hist.length>60)hist.shift()}
+function save(m){try{localStorage.setItem(KEY,JSON.stringify(D));document.body.classList.add('hasdraft')}catch(e){}if(m)$('#msg').textContent=m}
+function change(fn,m){snap();fn();save(m);render()}
+
+function setEdit(on){editing=on;document.body.classList.toggle('ed',on);render();if(on)$('#msg').textContent='Click any dashed text to change it. Changes save in this browser.'}
+$('#bDone').onclick=()=>{setEdit(false);if(location.hash==='#edit')history.replaceState(null,'',location.pathname)};
+addEventListener('hashchange',()=>{if(location.hash==='#edit'&&!editing)setEdit(true)});
+document.body.classList.add('anim');
+if(location.hash==='#edit')setEdit(true);else render();
+
+document.addEventListener('focusin',e=>{const el=e.target.closest('[data-k]');if(el&&editing)el.dataset.before=el.textContent});
+document.addEventListener('focusout',e=>{const el=e.target.closest('[data-k]');if(!el||!editing)return;const v=el.textContent.trim();if(v!==el.dataset.before){snap();set(el.dataset.k,v);save('Saved.');if(el.tagName==='H2')render()}});
+document.addEventListener('keydown',e=>{const el=e.target.closest('[data-k]');if(el&&e.key==='Enter'&&!el.classList.contains('tx')){e.preventDefault();el.blur()}});
+document.addEventListener('change',e=>{const f=e.target.dataset.f;if(f){snap();set(f,e.target.value.trim());save('Saved.');render()}if(e.target.dataset.a==='phbg'){snap();D.profile.photoBg=e.target.value;save('Backdrop changed.');render()}});
+document.addEventListener('input',e=>{if(e.target.dataset.a==='phbg')document.querySelector('.ph').style.setProperty('--phbg',e.target.value)});
+
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b||b.tagName==='INPUT')return;const a=b.dataset.a,l=b.dataset.l,i=+b.dataset.i;
+  if(a==='photo')return $('#fileIn').click();
+  if(a==='nophoto')return change(()=>D.profile.photo='','Photo removed.');
+  const list=l&&get(l);if(!list)return;
+  if(a==='add')change(()=>list.push(NEW[l]?NEW[l]():newItem()),'Added.');
+  if(a==='del'){if(l==='sections'&&!b.dataset.sure){b.dataset.sure=1;b.textContent='Click again to delete';return}change(()=>list.splice(i,1),'Removed. Undo brings it back.')}
+  if(a==='up'&&i>0)change(()=>list.splice(i-1,0,list.splice(i,1)[0]),'Moved.');
+  if(a==='down'&&i<list.length-1)change(()=>list.splice(i+1,0,list.splice(i,1)[0]),'Moved.');
+});
+$('#bAddSec').onclick=()=>{change(()=>D.sections.push(NEW.sections()),'Section added at the end.');[...document.querySelectorAll('.sec')].pop()?.scrollIntoView()};
+$('#bUndo').onclick=()=>{if(!hist.length)return $('#msg').textContent='Nothing to undo.';D=JSON.parse(hist.pop());save('Undone.');render()};
+$('#bReset').onclick=()=>{const r=$('#bReset');if(!r.dataset.sure){r.dataset.sure=1;r.textContent='Click again to discard';return}
+  delete r.dataset.sure;r.textContent='Discard draft';snap();D=structuredClone(BASE);try{localStorage.removeItem(KEY)}catch(e){}document.body.classList.remove('hasdraft');render();$('#msg').textContent='Back to the published version.'};
+
+// new photo, shrunk to 600px wide so the page stays light
+$('#fileIn').onchange=e=>{const f=e.target.files[0];if(!f)return;const img=new Image();img.onload=()=>{const W=600,H=Math.round(img.height*W/img.width),c=document.createElement('canvas');c.width=W;c.height=H;c.getContext('2d').drawImage(img,0,0,W,H);change(()=>D.profile.photo=c.toDataURL('image/jpeg',.85),'New photo set.');URL.revokeObjectURL(img.src)};img.src=URL.createObjectURL(f);e.target.value=''};
+
+const pageHtml=()=>SRC.replace(/(<script type="application\/json" id="data">)[\s\S]*?(<\/script>)/,(m,a,z)=>a+'\n'+JSON.stringify(D,null,1).replace(/</g,'\\u003c')+'\n'+z).replace(/<body class="[^"]*"/,'<body').replace(/<html([^>]*) class="dark"/,'<html$1');
+// publish: write the updated page straight to the GitHub repo that serves this site
+const TKEY='sumon-gh-key';
+function target(){const h=location.hostname,m=h.match(/^([\w-]+)\.github\.io$/i);if(D.site.repo)return{repo:D.site.repo,branch:D.site.branch||'main'};
+  if(!m)return null;const seg=location.pathname.split('/')[1]||'';return{repo:m[1]+'/'+(seg&&!seg.includes('.')?seg:m[1]+'.github.io'),branch:D.site.branch||'main'}}
+const b64=str=>{const u=new TextEncoder().encode(str);let s='';for(let i=0;i<u.length;i+=0x8000)s+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000));return btoa(s)};
+async function publish(tokenIn){const tg=target();if(!tg){$('#msg').textContent='Publishing works on your live site only. Open it there and add #edit.';return}
+  let key=tokenIn;try{key=key||localStorage.getItem(TKEY)}catch(e){}
+  if(!key){$('#tokRepo').textContent=tg.repo;$('#tokErr').textContent='';$('#tokIn').value='';$('#tok').classList.add('on');$('#tokIn').focus();return}
+  const api=`https://api.github.com/repos/${tg.repo}/contents/index.html`,hd={Authorization:'Bearer '+key,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
+  $('#bPub').disabled=true;$('#msg').textContent='Publishing…';
+  try{for(let attempt=0;attempt<2;attempt++){
+      const g=await fetch(api+'?ref='+encodeURIComponent(tg.branch),{headers:hd,cache:'no-store'});
+      if(g.status===401||g.status===403||g.status===404)throw{auth:true,st:g.status};
+      const sha=(await g.json()).sha;
+      const pu=await fetch(api,{method:'PUT',headers:{...hd,'Content-Type':'application/json'},body:JSON.stringify({message:'Update profile from edit mode',content:b64(pageHtml()),sha,branch:tg.branch})});
+      if(pu.status===409)continue;
+      if(pu.status===401||pu.status===403||pu.status===404)throw{auth:true,st:pu.status};
+      if(!pu.ok)throw{st:pu.status};
+      if(tokenIn)try{localStorage.setItem(TKEY,tokenIn)}catch(e){}
+      $('#tok').classList.remove('on');
+      try{localStorage.removeItem(KEY)}catch(e){}document.body.classList.remove('hasdraft');
+      $('#msg').textContent='Published. Everyone sees it in about a minute.';return}
+    throw{st:409}}
+  catch(err){if(err&&err.auth){try{localStorage.removeItem(TKEY)}catch(e){}
+      if($('#tok').classList.contains('on'))$('#tokErr').textContent='GitHub refused this key ('+err.st+'). Check that it can read and write Contents of '+tg.repo+'.';
+      else{$('#msg').textContent='GitHub key no longer works. Enter a new one.';publish()}}
+    else $('#msg').textContent='Could not publish'+(err&&err.st?' (GitHub error '+err.st+')':', check your connection')+'. Your draft is still saved here.'}
+  finally{$('#bPub').disabled=false}}
+$('#bPub').onclick=()=>publish();
+$('#tokOk').onclick=()=>{const v=$('#tokIn').value.trim();if(!v){$('#tokErr').textContent='Paste the key first.';return}publish(v)};
+$('#tokIn').onkeydown=e=>{if(e.key==='Enter')$('#tokOk').click()};
+$('#tokNo').onclick=()=>$('#tok').classList.remove('on');
+$('#bForget').onclick=()=>{try{localStorage.removeItem(TKEY)}catch(e){}$('#msg').textContent='GitHub key removed from this browser.'};
+function dlg(title,text,ok){$('#dlgT').textContent=title;$('#dlgX').value=text;$('#dlg').classList.add('on');$('#dlgOk').style.display=ok?'':'none';$('#dlgOk').onclick=ok}
+$('#dlgNo').onclick=()=>$('#dlg').classList.remove('on');
+$('#bExport').onclick=()=>{const html=pageHtml();try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));a.download='index.html';document.body.append(a);a.click();a.remove();$('#msg').textContent='Downloaded index.html. Upload it to your repo to publish.'}catch(err){}
+  dlg('If no download started, copy this whole page and save it as index.html:',html)};
+$('#bJson').onclick=()=>{const j=JSON.stringify(D,null,1);navigator.clipboard?.writeText(j).then(()=>$('#msg').textContent='Data copied.',()=>{});dlg('Your page data (keep a copy as a backup):',j)};
+$('#bImport').onclick=()=>dlg('Paste page data here, then press OK:','',()=>{try{const n=JSON.parse($('#dlgX').value);if(!n.profile||!n.sections)throw 0;change(()=>D=n,'Data loaded.');$('#dlg').classList.remove('on')}catch(err){$('#dlgT').textContent='That is not valid page data. Check it and try again.'}});
+}
+</script>
+</body>
+</html>
