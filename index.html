@@ -83,6 +83,15 @@ nav.tabs.scrolled{box-shadow:0 6px 14px -10px rgba(0,0,0,.35)}
 .it .sub{color:var(--mut);margin:2px 0 0;font-size:17px}
 .it p.tx{margin:6px 0 0;white-space:pre-line}
 .it .lk{margin:4px 0 0;font-size:17px}
+.tl{list-style:none;margin:14px 0 0;padding:0}
+.tl li{position:relative;padding:0 0 18px 30px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:0;top:7px;width:12px;height:12px;box-sizing:border-box;border-radius:50%;border:2px solid var(--mut)}
+.tl li:first-child::before{background:currentColor;border-color:currentColor}
+.tl li:not(:last-child)::after{content:"";position:absolute;left:5px;top:23px;bottom:-3px;width:2px;background:var(--mut);opacity:.35}
+.tl .rl{display:block;font-weight:600}
+.tl .dt{display:block;color:var(--mut);font-size:16px}
+.tl p{margin:4px 0 0}
 .it .nt{margin:2px 0 0;font-size:15px;color:var(--mut)}
 /* link cards: used for any section whose entries are links only */
 .sec.links .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
@@ -170,7 +179,7 @@ body.hasdraft.ed .draft{display:inline-block}
  {"title":"Biography","items":[
   {"title":"","sub":"","text":"I am a mathematics student at Khulna University, Bangladesh. I have completed my final-year examinations and am awaiting results. My undergraduate thesis, \"Enhancing Genetic Algorithm Performance for the Traveling Salesman Problem: Controlled Local Search versus Essential Mutation\", supervised by Md. Azizur Rahman, was defended in December 2026, and we are now adding experiments to submit it to a journal. In it I show that when a move is kept only if it shortens the tour, each mutation move becomes a descent with its own speed and depth, and that this explains which move is best at which budget. Alongside it I wrote a solo preprint that ablates essential mutation, local search and similarity elimination in an EAX-based memetic TSP solver.","url":"","linkLabel":""},
   {"title":"","sub":"","text":"I work on multi-agent pathfinding, and I have written my own C++ implementations of PIBT and LaCAM from the original papers, tested on the MovingAI benchmarks. For my master's I plan to study how to choose a real robot body when its controller is learned in simulation, using a small crawler with 3D-printed legs. I am also building Emeth, a Bengali-first AI that aims for higher performance from less computation. My mathematics background (ODEs, PDEs, numerical analysis, graph theory and mathematical modelling) shapes how I study optimisers: I want to know why an algorithm behaves the way it does, and not only whether it wins a benchmark.","url":"","linkLabel":""},
-  {"title":"","sub":"","text":"Outside research I founded and develop NekoTab, a tournament tabulation platform for competitive debate that has been used in more than 100 countries, with over 700 tournaments created on it. I am also preparing an agent for the AIWolf competition in 2027. I served as Assistant General Secretary of Noiayeek, the university debate club, and I have tutored mathematics and physics for grades 9 to 12 for four years. I am applying for master's programmes starting in 2027.","url":"","linkLabel":""}
+  {"title":"","sub":"","text":"Outside research I founded and develop NekoTab, a tournament tabulation platform for competitive debate that has been used in more than 100 countries, with over 700 tournaments created on it. I am also preparing an agent for the AIWolf competition in 2027. I served as Assistant General Secretary of Noiayeek, the university debate club, and I have tutored mathematics and physics for grades 9 to 12 for five years. I am applying for master's programmes starting in 2027.","url":"","linkLabel":""}
  ]},
  {"title":"Research interests","items":[
   {"title":"Evolutionary computation","sub":"","text":"Memetic algorithms and mutation operators for combinatorial optimisation, with controlled ablations that test which components actually matter.","url":"","linkLabel":""},
@@ -198,11 +207,10 @@ body.hasdraft.ed .draft{display:inline-block}
   {"title":"Modeling the Impact of Sea Surface Temperature Variability on Marine Fish Production in Bangladesh","sub":"Tamim Hasan, Easir Arafath, Abu Bakkar Siddik Sumon, Ehsanul Karim Bin Razi Aman, Lasker Ershad Ali, Md. Haider Ali Biswas. Book chapter in Mathematical and Social Sciences for Sustainable Futures, Vol. 6, pp. 211–244. IIP Series, 2026.","text":"Combines satellite sea-surface temperature with FAO and Department of Fisheries landings for Bangladesh's Bay of Bengal coast. A quadratic regression finds the temperature at which production peaks. Above it, production falls more steeply the warmer the water gets, and landings drop sharply in the hottest months.","url":"https://doi.org/10.58532/nbennur3239C14","linkLabel":"DOI: 10.58532/nbennur3239C14"}
  ]},
  {"title":"Experience","items":[
-  {"title":"Founder and developer, NekoTab","sub":"","text":"Designs, builds and runs the platform end to end. Used in more than 100 countries, with over 700 tournaments created.","url":"https://nekotab.com","linkLabel":"nekotab.com"},
-  {"title":"Assistant General Secretary, Noiayeek (Khulna University debate club)","sub":"","text":"Organised three to four club events and taught new members how to debate. Stepped down to build NekoTab.","url":"","linkLabel":""},
+  {"title":"Founder | NekoTab and NekoTab Community","sub":"","text":"Two debate tournaments planned for 2027:\n• A national tournament in Bangladesh for school and college students, with a workshop on communication skills.\n• An international tournament that connects school and college students across countries through debate.","url":"https://www.nekotab.com","linkLabel":"www.nekotab.com","linkPrefix":"Visit: "},
+  {"title":"Assistant General Secretary | Noiayeek","sub":"Khulna University debate club · 2023–2025","text":"","url":"","linkLabel":"","timeline":[{"role":"Assistant General Secretary","date":"2025","text":"Organised club events and taught new members how to debate. Stepped down to build NekoTab."},{"role":"Executive Member","date":"2024","text":""},{"role":"General Member","date":"2023","text":""}]},
   {"title":"Trainer, Tab Director Training Workshop","sub":"Debate Association of Kenya","text":"","url":"","linkLabel":""},
-  {"title":"Organiser, two national debate tournaments","sub":"","text":"Key organiser of two national tournaments with more than 30 participating universities.","url":"","linkLabel":""},
-  {"title":"Tutor, mathematics and physics","sub":"4 years","text":"Grades 9 to 12, more than 20 students.","url":"","linkLabel":""}
+  {"title":"Tutor, mathematics and physics","sub":"October 2021 – December 2026","text":"Taught more than 50 students in grades 9 to 12.","url":"","linkLabel":""}
  ]},
  {"title":"Honours","items":[
   {"title":"Regional champion, Bangladesh Physics Olympiad 2020","sub":"Dhaka North Region","text":"","url":"","linkLabel":""},
@@ -288,6 +296,7 @@ function render(){
       ${it.title||editing?t(b+'.title',it.title,'h3','Heading (optional)'):''}
       ${it.sub||editing?t(b+'.sub',it.sub,'p','Detail line (optional)','sub'):''}
       ${it.text||editing?t(b+'.text',it.text,'p','Text (optional)','tx'):''}
+      ${it.timeline?`<ol class="tl">${it.timeline.map((x,ti)=>`<li>${t(`${b}.timeline.${ti}.role`,x.role,'span','Role','rl')}${t(`${b}.timeline.${ti}.date`,x.date,'span','Year','dt')}${x.text||editing?t(`${b}.timeline.${ti}.text`,x.text,'p','Text (optional)'):''}</li>`).join('')}</ol>`:''}
       ${it.url?`<p class="lk">${esc(it.linkPrefix)}<a href="${esc(safeUrl(it.url))}">${esc(it.linkLabel||it.url)}</a></p>`:''}
       ${it.note?`<p class="nt">${esc(it.note)}</p>`:''}
       <div class="fld"><input data-f="${b}.url" value="${esc(it.url)}" placeholder="Link (optional)" aria-label="Link"><input data-f="${b}.linkLabel" value="${esc(it.linkLabel)}" placeholder="Link text" aria-label="Link text"></div>
